@@ -1,0 +1,58 @@
+{
+  "status": "success",
+  "results": [
+    {
+      "status": "failed",
+      "path": "",
+      "absolute_path": "",
+      "url": "",
+      "message": "Image generation failed: Image creation failed (oneapi): HTTP 400 error: {\"error\":{\"message\":\"Your request was rejected by the safety system. If you believe this is an error, contact us at Azure support ticket and include the request ID 8246d002-af5d-45e4-9d1e-3e57563e53ea. safety_violations=[violence]. (request id: 2026050421504246609038984642018)\",\"type\":\"image_generation_user_error\",\"param\":\"\",\"code\":\"moderation_blocked\"}}",
+      "description": "Veterinary arthroscopic view inside a dog's knee joint showing a torn cranial cruciate ligament (CCL), medical endoscope perspective with arthroscopic camera view, soft tissue visible, ligament tear clearly shown, surgical medical imaging style, dark background with illuminated joint interior",
+      "style": "photorealistic",
+      "filename": "arthroscopy-dog-knee-ccl-tear.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5lto4yaafma/fuji-persona-cs-c-arm.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5lto4yaafma/fuji-persona-cs-c-arm.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5lto4yaafma/fuji-persona-cs-c-arm.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Fuji Persona CS mobile C-arm fluoroscopy system in a veterinary surgical operating room, the machine displaying the Fuji brand logo, compact mobile C-arm design with monitor display, professional medical equipment, clean clinical setting",
+      "style": "photorealistic",
+      "filename": "fuji-persona-cs-c-arm.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5lwemiaafmq/arthroscopy-dog-knee-view.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5lwemiaafmq/arthroscopy-dog-knee-view.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5lwemiaafmq/arthroscopy-dog-knee-view.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Veterinary arthroscopy surgical monitor display showing a clean canine stifle joint interior during minimally invasive surgery, medical endoscopy screen view, soft pink tissue visible, professional surgical imaging, clinical medical photography style",
+      "style": "photorealistic",
+      "filename": "arthroscopy-dog-knee-view.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5pcpviaafla/hero-dog-running-field.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5pcpviaafla/hero-dog-running-field.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5pcpviaafla/hero-dog-running-field.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Cinematic wide-angle hero banner of a happy golden retriever running at full speed across a sunlit grassy field, ears flapping, joyful expression, warm golden hour lighting, shallow depth of field with soft blurred trees in background, no buildings, no people, no medical equipment, pure joyful motion and energy",
+      "style": "photorealistic",
+      "filename": "hero-dog-running-field.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5pcq2yaaflq/happy-dog-tennis-ball.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5pcq2yaaflq/happy-dog-tennis-ball.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1154503/2026-05-04/n5pcq2yaaflq/happy-dog-tennis-ball.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "A happy dog running outdoors with a tennis ball in its mouth, bright sunny day, green grass, action shot capturing joyful movement, no surgical implants, no medical equipment, no people, just a healthy active dog enjoying play",
+      "style": "photorealistic",
+      "filename": "happy-dog-tennis-ball.jpg"
+    }
+  ],
+  "success_count": 2,
+  "failed_count": 0,
+  "message": "Generated 2/2 images"
+}

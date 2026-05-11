@@ -1,0 +1,19 @@
+2026-04-25 22:51:35,522 - main - INFO - === Logging system initialized ===
+2026-04-25 22:51:35,522 - main - INFO - Log file: logs/app_20260425_225135.log
+2026-04-25 22:51:35,523 - main - INFO - Log level: INFO
+2026-04-25 22:51:35,524 - main - INFO - Timestamp: 20260425_225135
+2026-04-25 22:51:36,559 - main - INFO - Included router: routers.aihub.router
+2026-04-25 22:51:36,580 - main - INFO - Included router: routers.auth.router
+2026-04-25 22:51:36,639 - main - INFO - Included router: routers.contact_submissions.router
+2026-04-25 22:51:36,641 - main - INFO - Included router: routers.health.router
+2026-04-25 22:51:36,665 - main - INFO - Included router: routers.settings.router
+2026-04-25 22:51:36,707 - main - INFO - Included router: routers.storage.router
+2026-04-25 22:51:36,716 - main - INFO - Included router: routers.user.router
+2026-04-25 22:51:36,717 - main - INFO - === Application startup initiated ===
+2026-04-25 22:51:36,718 - services.database - INFO - Ignore creating tables
+2026-04-25 22:51:36,718 - services.mock_data - INFO - Ignore initialize data
+2026-04-25 22:51:36,718 - services.auth - INFO - Ignore initialize admin
+2026-04-25 22:51:36,718 - main - INFO - === Application startup completed successfully ===
+2026-04-25 23:05:53,977 - services.database - DEBUG - [DB_OP] Starting database close
+2026-04-25 23:05:53,977 - services.database - INFO - Database connections closed
+2026-04-25 23:05:53,978 - services.database - DEBUG - [DB_OP] Database close completed in 0.0006s
